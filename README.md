@@ -9,8 +9,9 @@ A Java desktop application where **managers** evaluate employees, set goals, giv
 | Name | Role / Modules |
 |------|----------------|
 | Aryan Solanki | Developer |
-| Aakash | Testing |
-| Sanchita | Documentation |
+| Sanchita | Team member |
+| Aakash | Team member |
+| Mayank | Team member |
 
 ## Features
 
